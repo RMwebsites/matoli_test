@@ -4,6 +4,9 @@
 - Type: Fredoka (round, like the logo) + Nunito Sans. Headline is the bio line "Gelados autorais e muitas delícias!".
 - Two shops, each with its own live status and hours (Google Maps). Flavours are from the board in the shop.
 
+## v2 (22 Dec 2026)
+The cup is drawn properly: tapered cup, rim, three scoops and the stamped wafer. Each flavour button shows its colour. Flavours and sweets are full-bleed photo and list; the two shops show their status in plain text instead of cards. Signature motion: the scoops are served into the cup, once.
+
 ## Contrast (WCAG AA)
 | Pair | Ratio |
 |---|---|
